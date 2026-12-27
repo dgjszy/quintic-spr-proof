@@ -1,5 +1,8 @@
 # Quintic SPR Proof
 
+> [!NOTE]
+> Development and maintenance have moved to [RobustSPR](https://github.com/dgjszy/RobustSPR) (private, access required).
+
 [简体中文](README.zh-CN.md)
 
 A standalone Lean 4 / mathlib formalization of robust strictly positive-real (SPR) synthesis for real monic quintic interval polynomials.

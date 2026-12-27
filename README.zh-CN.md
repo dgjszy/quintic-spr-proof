@@ -1,5 +1,8 @@
 # 五阶 SPR 证明
 
+> [!NOTE]
+> 后续开发与维护已迁至 [RobustSPR](https://github.com/dgjszy/RobustSPR)（私有仓库，需访问权限）。
+
 [English](README.md)
 
 本仓库是一个独立的 Lean 4 / mathlib 形式化工程，证明实系数首一五阶区间多项式族的鲁棒严格正实（SPR）综合定理。
